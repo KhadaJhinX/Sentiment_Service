@@ -1,0 +1,48 @@
+# ======IDE与编辑器======
+.idea/
+*.iml
+.vscode/
+*.swp
+# ======Python虚拟环境======
+.venv/
+venv/
+env/
+# ======Python编译与缓存======
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+# ======构建产物======
+build/
+dist/
+dist_bak/
+# ======前端依赖======
+node_modules/
+.pnpm-store/
+# ======运行时产物与日志======
+var/
+logs/
+*.log
+# ======本地模型======
+atguigu/models/
+# ======敏感信息======
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# ======爬虫运行时数据======
+crawler/.runtime/
+crawler/MediaCrawler/browser_data/
+crawler/MediaCrawler/cache/
+crawler/MediaCrawler/data/
+# ======操作系统======
+.DS_Store
+Thumbs.db
+desktop.ini
+# init-db成功后生成的本地库配置
+crawler/app/db/data/.db_config.json
